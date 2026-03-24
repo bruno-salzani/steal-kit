@@ -1,0 +1,50 @@
+[tool.poetry]
+name = "meu-projeto-poetry"
+version = "1.0.0"
+description = "Um exemplo de projeto Python com Poetry"
+authors = ["Seu Nome <seu.email@example.com>"]
+readme = "README.md"
+homepage = "https://github.com/seu-usuario/meu-projeto"
+repository = "https://github.com/seu-usuario/meu-projeto"
+keywords = ["python", "build", "poetry"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+requests = "^2.25.0"
+click = "^7.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^6.0"
+black = "^21.0"
+flake8 = "^3.8"
+pytest-cov = "^2.0"
+
+[tool.poetry.scripts]
+meu-comando-poetry = "meu_projeto_poetry.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.build]
+generate-setup-file = false
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --cov=meu_projeto_poetry"

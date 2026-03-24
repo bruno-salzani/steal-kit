@@ -1,0 +1,10 @@
+psutil
+watchdog
+pywin32
+requests
+fastapi
+uvicorn
+websockets
+jinja2
+python-multipart
+aiofiles

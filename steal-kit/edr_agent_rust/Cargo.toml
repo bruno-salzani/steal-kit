@@ -1,0 +1,20 @@
+[package]
+name = "edr_agent_rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Performance and footprint
+sysinfo = "0.29"      # Equivalent to psutil
+notify = "5.0"       # Equivalent to watchdog
+tokio = { version = "1.0", features = ["full"] } # Multithreading/Async
+reqwest = { version = "0.11", features = ["json"] } # API client
+tungstenite = "0.20" # WebSockets
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"        # For process injection hash checking
+hostname = "0.3"
+whoami = "1.4"
+local-ip-address = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+winapi = { version = "0.3", features = ["winuser", "winreg", "shellapi", "processthreadsapi"] }

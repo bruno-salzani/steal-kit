@@ -1,0 +1,12 @@
+
+<Sysmon schemaversion="4.82">
+  <EventFiltering>
+    <RuleGroup name="" groupRelation="or">
+      <FileCreate onmatch="include">
+        <TargetFilename condition="contains">AppData\Local\Google\Chrome\User Data\Default\Login Data</TargetFilename>
+        <TargetFilename condition="contains">AppData\Local\Google\Chrome\User Data\Default\Cookies</TargetFilename>
+        <TargetFilename condition="contains">AppData\Roaming\Mozilla\Firefox\Profiles</TargetFilename>
+      </FileCreate>
+    </RuleGroup>
+  </EventFiltering>
+</Sysmon>

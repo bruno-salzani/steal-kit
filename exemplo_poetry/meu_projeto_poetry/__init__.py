@@ -1,0 +1,1 @@
+# Arquivo init para meu_projeto_poetry

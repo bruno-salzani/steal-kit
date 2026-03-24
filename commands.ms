@@ -1,0 +1,2 @@
+- Inicie o servidor: python edr_server/server.py
+- Inicie o agente: python edr_agent/agent.py

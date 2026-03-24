@@ -1,0 +1,970 @@
+[
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.08).",
+        "process_name": "Trae.exe",
+        "pid": 1232,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:24"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "RobloxPlayerBeta.exe",
+        "pid": 11196,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:24"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.04).",
+        "process_name": "Trae.exe",
+        "pid": 1236,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:27"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:510:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Spotify.exe",
+        "pid": 3584,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:27"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 23.4.73.18:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "RobloxPlayerBeta.exe",
+        "pid": 11196,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:30"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "process_name": "msedge.exe",
+        "pid": 2108,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:30"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:365:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Spotify.exe",
+        "pid": 4420,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:32"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "process_name": "msedge.exe",
+        "pid": 2180,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:32"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "RobloxPlayerBeta.exe",
+        "pid": 11196,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:34"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.07).",
+        "process_name": "Trae.exe",
+        "pid": 2892,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:35"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Trae.exe' connected to 23.193.118.97:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Trae.exe",
+        "pid": 10544,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:37"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Spotify.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.17).",
+        "process_name": "Spotify.exe",
+        "pid": 4296,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:37"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'adb.exe' connected to 127.0.0.1:55182. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "adb.exe",
+        "pid": 13340,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:39"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Spotify.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.26).",
+        "process_name": "Spotify.exe",
+        "pid": 4420,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:39"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2800:3f0:4003:c02::bc:5228. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Spotify.exe",
+        "pid": 4420,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:42"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Discord.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.09).",
+        "process_name": "Discord.exe",
+        "pid": 4604,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:42"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Trae.exe' connected to 127.0.0.1:51000. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Trae.exe",
+        "pid": 12952,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:44"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'dllhost.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.01).",
+        "process_name": "dllhost.exe",
+        "pid": 5112,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:45"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.16.169.248:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Trae.exe",
+        "pid": 7996,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:47"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'msedgewebview2.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.13).",
+        "process_name": "msedgewebview2.exe",
+        "pid": 5616,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:47"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "RobloxPlayerBeta.exe",
+        "pid": 11196,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:49"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'RiotClientCrashHandler.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.25).",
+        "process_name": "RiotClientCrashHandler.exe",
+        "pid": 6100,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:49"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.17.45.23:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Trae.exe",
+        "pid": 10544,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:51"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'cmd.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.16).",
+        "process_name": "cmd.exe",
+        "pid": 6200,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:52"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "process_name": "Trae.exe",
+        "pid": 6264,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:54"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2001:12e0:803:ba::c93f:5e2b:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Spotify.exe",
+        "pid": 4420,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:54"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Network Monitor",
+        "alert_type": "Exfiltration Pattern Detected",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:7c5:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "process_name": "Spotify.exe",
+        "pid": 4420,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:57"
+    },
+    {
+        "hostname": "DESKTOP-A3B6LV6",
+        "module_name": "Advanced Detection",
+        "alert_type": "High Entropy Command Line",
+        "description": "Process 'Discord.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.11).",
+        "process_name": "Discord.exe",
+        "pid": 6960,
+        "executable_path": null,
+        "timestamp": "2026-03-16 07:08:56"
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:27:54.188379",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:365:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:27:55.068592",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Anti-Tampering (Self-Protection)' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:27:57.154521",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.16.169.239:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 10544,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:27:58.612959",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Professional Multi-Channel Dashboard' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:27:59.860566",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:7c5:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:01.806978",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "details": {
+            "process_name": "msedge.exe",
+            "pid": 2108,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:02.446122",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:365:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:04.448478",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "details": {
+            "process_name": "msedge.exe",
+            "pid": 2180,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:05.258638",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2800:3f0:4003:c02::bc:5228. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:07.158263",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.19).",
+        "details": {
+            "process_name": "msedge.exe",
+            "pid": 2336,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:07.801187",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Spotify.exe' connected to 2600:1901:1:7c5:::443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:10.625135",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:10.172730",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.07).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 2892,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:11.363992",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Anti-Tampering (Self-Protection)' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:13.439631",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.16.169.244:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 10544,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:14.269836",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Professional Multi-Channel Dashboard' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:15.091463",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Spotify.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.17).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4296,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:16.398835",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'adb.exe' connected to 127.0.0.1:55182. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "adb.exe",
+            "pid": 13340,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:17.859403",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Spotify.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.26).",
+        "details": {
+            "process_name": "Spotify.exe",
+            "pid": 4420,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:18.955167",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:20.513262",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Discord.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.09).",
+        "details": {
+            "process_name": "Discord.exe",
+            "pid": 4604,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:21.558038",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Trae.exe' connected to 88.221.0.39:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 10544,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:24.233535",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'adb.exe' connected to 127.0.0.1:55183. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "adb.exe",
+            "pid": 13340,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:24.318895",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'dllhost.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.01).",
+        "details": {
+            "process_name": "dllhost.exe",
+            "pid": 5112,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:27.096519",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:27.735148",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'msedgewebview2.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.13).",
+        "details": {
+            "process_name": "msedgewebview2.exe",
+            "pid": 5616,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:30.034002",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Code.exe' connected to 20.189.173.27:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Code.exe",
+            "pid": 8644,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:30.329836",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'RiotClientCrashHandler.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.25).",
+        "details": {
+            "process_name": "RiotClientCrashHandler.exe",
+            "pid": 6100,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:30.288576",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Professional Multi-Channel Dashboard' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:33.064071",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'adb.exe' connected to 127.0.0.1:55179. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "adb.exe",
+            "pid": 13340,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:33.168387",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'cmd.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.16).",
+        "details": {
+            "process_name": "cmd.exe",
+            "pid": 6200,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:35.794142",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.17.45.4:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 10544,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:35.982110",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.03).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 6264,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:39.340126",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.09).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 6892,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:38.621184",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:42.590643",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 128.116.86.3:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:43.415858",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Anti-Tampering (Self-Protection)' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:42.153809",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Discord.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.11).",
+        "details": {
+            "process_name": "Discord.exe",
+            "pid": 6960,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:45.460934",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'RobloxPlayerBeta.exe' connected to 184.85.131.94:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "RobloxPlayerBeta.exe",
+            "pid": 11196,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:46.334516",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Anti-Tampering.Module.Stopped",
+        "severity": "HIGH",
+        "module_name": "Anti-Tampering",
+        "description": "Watchdog detected that critical module 'Professional Multi-Channel Dashboard' has stopped. Potential tampering detected.",
+        "details": {
+            "process_name": null,
+            "pid": null,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:46.864886",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'msedge.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.02).",
+        "details": {
+            "process_name": "msedge.exe",
+            "pid": 7216,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:48.299017",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Network.Monitor.Exfiltration.Pattern.Detected",
+        "severity": "HIGH",
+        "module_name": "Network Monitor",
+        "description": "Unauthorized process 'Trae.exe' connected to 2.16.169.248:443. Matches data exfiltration pattern (HTTP POST to external IP).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 7996,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    },
+    {
+        "agent_id": "py-agent-DESKTOP-A3B6LV6",
+        "timestamp_utc": "2026-03-16T10:28:49.779937",
+        "hostname": "DESKTOP-A3B6LV6",
+        "username": "USER",
+        "event_type": "Advanced.Detection.High.Entropy.Command.Line",
+        "severity": "HIGH",
+        "module_name": "Advanced Detection",
+        "description": "Process 'Trae.exe' executed with highly suspicious or obfuscated arguments (Entropy: 5.05).",
+        "details": {
+            "process_name": "Trae.exe",
+            "pid": 7296,
+            "executable_path": null
+        },
+        "is_behavioral_anomaly": false
+    }
+]

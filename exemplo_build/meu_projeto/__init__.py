@@ -1,0 +1,1 @@
+# Arquivo init para tornar meu_projeto um pacote Python
